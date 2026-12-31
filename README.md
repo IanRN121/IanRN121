@@ -8,15 +8,15 @@ shipped product myself, using AI agents like Claude Code.
 
 ### Experience
 
-- **Corgi** (Y Combinator–backed AI insurance carrier): GTM Representative, Sep–Dec 2026
+- **Corgi** (Y Combinator–backed AI insurance carrier): GTM Representative, Sep–Dec 2026<br>
   Built and managed a book of 50+ insurance brokers, onboarded them onto the quoting portal, and used AI tools in underwriting to keep submissions moving to bind.
-- **Moxie**: Sales Team Lead, Summers 2024–2026
+- **Moxie**: Sales Team Lead, Summers 2024–2026<br>
   Led a team of 11 reps and personally sold 500+ accounts. My recruits were the office's top rookie every summer.
 - **Case competitions:** Winning team, Akzo Nobel (Amsterdam, 2025). Semifinalist, Sunoco × BYU (2025).
 
 ### Now
 
-- 🎓 B.S. track at Brigham Young University · 3.83 GPA · Dean's List
+- 🎓 Pre-business at Brigham Young University (Class of 2028) · 3.83 GPA · Dean's List
 - 🤖 BYU AI Foundry / AI PM Bootcamp: agent-driven product development with Claude Code
 - 🛠️ Toolkit: Claude Code · Git & GitHub · HTML/CSS · SQL · HubSpot
 

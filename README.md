@@ -3,12 +3,12 @@
 **Business student at BYU Marriott, building products with AI coding agents.**
 
 I come from the go-to-market side: door-to-door sales, team leadership, and most
-recently a GTM role at a YC-backed AI insurance startup. Now I'm learning to take ideas from spec to
+recently a founding GTM role at a YC-backed AI insurance startup. Now I'm learning to take ideas from spec to
 shipped product myself, using AI agents like Claude Code.
 
 ### Experience
 
-- **Corgi** (Y Combinator–backed AI insurance carrier): GTM Representative, Sep–Dec 2026<br>
+- **Corgi** (Y Combinator–backed AI insurance carrier): Founding GTM Representative, Sep–Dec 2026<br>
   Built and managed a book of 50+ insurance brokers, onboarded them onto the quoting portal, and used AI tools in underwriting to keep submissions moving to bind.
 - **Moxie**: Sales Team Lead, Summers 2024–2026<br>
   Led a team of 11 reps and personally sold 500+ accounts. My recruits were the office's top rookie every summer.
@@ -18,7 +18,7 @@ shipped product myself, using AI agents like Claude Code.
 
 - 🎓 Pre-business at Brigham Young University (Class of 2028) · 3.83 GPA · Dean's List
 - 🤖 Working through the BYU Strategy AI PM Bootcamp: agent-driven product development with Claude Code
-- 🛠️ Toolkit: Claude Code · Git & GitHub · HTML/CSS · SQL · HubSpot
+- 🛠️ Toolkit: Claude Code · Git & GitHub · HTML/CSS/JavaScript · SQL · Excel · Tableau · HubSpot
 
 ### Projects
 

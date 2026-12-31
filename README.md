@@ -10,8 +10,8 @@ shipped product myself, using AI agents like Claude Code.
 
 - **Corgi** (Y Combinator–backed AI insurance carrier): Founding GTM Representative, Sep–Dec 2026<br>
   Built and managed a book of 50+ insurance brokers, onboarded them onto the quoting portal, and used AI tools in underwriting to keep submissions moving to bind.
-- **Moxie**: Sales Team Lead, Summers 2024–2026<br>
-  Led a team of 11 reps and personally sold 500+ accounts. My recruits were the office's top rookie every summer.
+- **Moxie** (door-to-door pest control, Dallas): Sales Team Lead, three seasons, 2024–2026<br>
+  Three years in sales leadership: recruited, trained, and led a team of 11 reps while personally selling 500+ accounts. Developed the office's top-performing rookie every summer.
 - **Case competitions:** Winning team, Akzo Nobel (Amsterdam, 2025). Semifinalist, Sunoco × BYU (2025).
 
 ### Now

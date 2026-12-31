@@ -17,7 +17,7 @@ shipped product myself, using AI agents like Claude Code.
 ### Now
 
 - 🎓 Pre-business at Brigham Young University (Class of 2028) · 3.83 GPA · Dean's List
-- 🤖 BYU AI Foundry / AI PM Bootcamp: agent-driven product development with Claude Code
+- 🤖 Working through the BYU Strategy AI PM Bootcamp: agent-driven product development with Claude Code
 - 🛠️ Toolkit: Claude Code · Git & GitHub · HTML/CSS · SQL · HubSpot
 
 ### Projects

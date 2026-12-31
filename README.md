@@ -1,14 +1,34 @@
-# Hi, I'm Ian 👋
+## Ian Romero
 
-BYU Marriott School of Business student (pre-business, 3.83 GPA) learning to
-build products with AI coding agents.
+**Business student at BYU Marriott, building products with AI coding agents.**
 
-- 🚀 Most recently: GTM Representative at **Corgi** (YC-backed AI insurance carrier).
-  I built a book of 50+ brokers and used AI tools to move deals to bind.
-- 🤖 Now: BYU AI Foundry / AI PM Bootcamp, building with Claude Code
-- 🏆 Winning team, Akzo Nobel case competition (Amsterdam); semifinalist, Sunoco x BYU
-- 🌍 Fluent in Spanish, learning Italian. Studied abroad in Milan.
+I come from the go-to-market side: door-to-door sales, team leadership, and most
+recently a GTM role at a YC-backed AI insurance startup. Now I'm learning to take ideas from spec to
+shipped product myself, using AI agents like Claude Code.
 
-**Currently working with:** Claude Code · GitHub · Next.js · Node.js
+### Experience
 
-📫 iromero5@byu.edu · [LinkedIn](https://www.linkedin.com/in/ian-romero-2b4a5b303/)
+- **Corgi** (Y Combinator–backed AI insurance carrier): GTM Representative, Sep–Dec 2026
+  Built and managed a book of 50+ insurance brokers, onboarded them onto the quoting portal, and used AI tools in underwriting to keep submissions moving to bind.
+- **Moxie**: Sales Team Lead, Summers 2024–2026
+  Led a team of 11 reps and personally sold 500+ accounts. My recruits were the office's top rookie every summer.
+- **Case competitions:** Winning team, Akzo Nobel (Amsterdam, 2025). Semifinalist, Sunoco × BYU (2025).
+
+### Now
+
+- 🎓 B.S. track at Brigham Young University · 3.83 GPA · Dean's List
+- 🤖 BYU AI Foundry / AI PM Bootcamp: agent-driven product development with Claude Code
+- 🛠️ Toolkit: Claude Code · Git & GitHub · HTML/CSS · SQL · HubSpot
+
+### Projects
+
+- [**Personal site**](https://ianrn121.github.io): my portfolio and résumé site, built in BYU IS 201
+
+### Beyond work
+
+Fluent in Spanish (served a two-year mission in Spanish-speaking communities), learning Italian
+after a semester abroad based in Milan, and an Eagle Scout.
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/ian-romero-2b4a5b303/) · iromero5@byu.edu · Provo, UT
